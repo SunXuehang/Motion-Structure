@@ -34,3 +34,11 @@ renders/rtk_scan_occlusion_3d_v5_20261028.html
 renders/rtk_scan_occlusion_v3_20261028.svg
 reports/rtk_mount_sources/
 vendor/livox/*.stp
+
+# Screen support draft deliverables and validation record.
+!exports/screen_addon_60deg_DRAFT.step
+!renders/screen_addon_60deg_draft.png
+!renders/screen_addon_60deg_detail.png
+!renders/screen_addon_slide_clearance.png
+!renders/screen_addon_side_view.png
+!reports/screen_addon_20261123_draft.json

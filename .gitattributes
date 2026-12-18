@@ -5,3 +5,8 @@ tests/rtk_mount_baseline_v2.step binary
 tests/rtk_mount_baseline_v5.step binary
 # Generated offline viewer includes the Plotly bundle; regenerate instead of merging.
 renders/rtk_scan_occlusion_3d_v6_20261028.html binary
+
+# Preserve the exact screen draft and its source assembly across checkouts.
+exports/screen_addon_60deg_DRAFT.step binary
+step/standing_device_with_screen_DRAFT.step binary
+step/standing_device_with_rtk_v6_metal.step binary

@@ -1,0 +1,645 @@
+{
+  "status": "COMPACT CABLE-ACCESS DRAFT - PHYSICAL TRIAL FIT PENDING",
+  "date": "2026-11-23",
+  "screen_reference": {
+    "width_mm": 164.0,
+    "height_mm": 101.0,
+    "thickness_upper_envelope_mm": 8.0,
+    "mass_g": 200.0,
+    "angle_above_board_deg": 60.0,
+    "rear_plane_center_board_xyz_mm": [
+      0,
+      -82.0,
+      59.73428289111415
+    ],
+    "M4_hole_pitch_mm": 74.0,
+    "slot_width_length_mm": [
+      4.5,
+      7.0
+    ],
+    "possible_horizontal_pitch_range_mm": [
+      71,
+      77
+    ]
+  },
+  "rtk_orientation": "Unchanged; original assembly instances and source files preserved. No RTK reclocking required.",
+  "uwb": "Excluded from this layout as requested.",
+  "mounting_foot_thickness_mm": 4.0,
+  "side_reinforcement": {
+    "count": 2,
+    "thickness_mm": 2.5,
+    "upper_edge_YZ_mm": [
+      [
+        -67.90192378864668,
+        78.15286717815624
+      ],
+      [
+        -20,
+        64.1522
+      ]
+    ],
+    "profile": "Upper wedge removed along the user-marked diagonal; lower triangular support retained."
+  },
+  "mounting_tracks": {
+    "slot_width_length_mm": [
+      3.6,
+      25.0
+    ],
+    "M3_shank_diameter_mm": 3,
+    "mounting_axes_xy_mm": [
+      [
+        -59.0,
+        -35.0
+      ],
+      [
+        -59.0,
+        -25.0
+      ],
+      [
+        59.0,
+        -35.0
+      ],
+      [
+        59.0,
+        -25.0
+      ]
+    ],
+    "travel_y_mm": [
+      -10.0,
+      2.0
+    ],
+    "total_travel_mm": 12.0,
+    "continuous_rail_and_web_sweep": [
+      {
+        "side": "left",
+        "bounds_board_mm": {
+          "min": [
+            -66.0,
+            -86.0,
+            60.1522
+          ],
+          "max": [
+            -52.0,
+            -8.5,
+            83.0
+          ],
+          "size": [
+            14.0,
+            77.5,
+            22.8478
+          ]
+        },
+        "carrier_overlap_mm3": 0.0,
+        "ear_and_reinforcement_clearance_mm": 3.1833333333332092
+      },
+      {
+        "side": "right",
+        "bounds_board_mm": {
+          "min": [
+            52.0,
+            -86.0,
+            60.1522
+          ],
+          "max": [
+            66.0,
+            -8.5,
+            83.0
+          ],
+          "size": [
+            14.0,
+            77.5,
+            22.8478
+          ]
+        },
+        "carrier_overlap_mm3": 0.0,
+        "ear_and_reinforcement_clearance_mm": 3.183333333333195
+      }
+    ],
+    "sampled_poses": [
+      {
+        "shift_y_mm": -10.0,
+        "M3_shank_overlap_mm3": 0.0,
+        "fixed_parts_overlap_mm3": 0.0,
+        "M3_tool_overlap_mm3": 0.0,
+        "fixed_cable_surface_clearance_mm": 1.5940940441328983,
+        "radar_tilt_samples": [
+          {
+            "angle_deg": 0,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 17.57600899710527,
+            "radar_plug_to_screen_mm": 13.949273764445962,
+            "radar_plug_to_typec_head_mm": 13.010512518349318
+          },
+          {
+            "angle_deg": 20,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 8.626151124932495,
+            "radar_plug_to_screen_mm": 20.703760583907556,
+            "radar_plug_to_typec_head_mm": 13.239676705306318
+          },
+          {
+            "angle_deg": 40,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 15.664015501398879,
+            "radar_plug_to_screen_mm": 48.78557530705532,
+            "radar_plug_to_typec_head_mm": 34.737744028347485
+          }
+        ]
+      },
+      {
+        "shift_y_mm": 0,
+        "M3_shank_overlap_mm3": 0.0,
+        "fixed_parts_overlap_mm3": 0.0,
+        "M3_tool_overlap_mm3": 0.0,
+        "fixed_cable_surface_clearance_mm": 1.5940940441328983,
+        "radar_tilt_samples": [
+          {
+            "angle_deg": 0,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 9.834015583407302,
+            "radar_plug_to_screen_mm": 5.289019726601581,
+            "radar_plug_to_typec_head_mm": 7.589067404221233
+          },
+          {
+            "angle_deg": 20,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 2.781107959597347,
+            "radar_plug_to_screen_mm": 11.396074420123913,
+            "radar_plug_to_typec_head_mm": 3.8427504974472377
+          },
+          {
+            "angle_deg": 40,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 5.858706099524085,
+            "radar_plug_to_screen_mm": 41.46026661692987,
+            "radar_plug_to_typec_head_mm": 26.701174471570056
+          }
+        ]
+      },
+      {
+        "shift_y_mm": 2.0,
+        "M3_shank_overlap_mm3": 0.0,
+        "fixed_parts_overlap_mm3": 0.0,
+        "M3_tool_overlap_mm3": 0.0,
+        "fixed_cable_surface_clearance_mm": 1.5940940441328983,
+        "radar_tilt_samples": [
+          {
+            "angle_deg": 0,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 8.147976733389546,
+            "radar_plug_to_screen_mm": 3.5569689190327054,
+            "radar_plug_to_typec_head_mm": 7.566565782228295
+          },
+          {
+            "angle_deg": 20,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 1.4078523564908272,
+            "radar_plug_to_screen_mm": 9.701313012353037,
+            "radar_plug_to_typec_head_mm": 1.9633652558754218
+          },
+          {
+            "angle_deg": 40,
+            "maximum_overlap_mm3": 0.0,
+            "cable_surface_clearance_mm": 3.911270357756898,
+            "radar_plug_to_screen_mm": 40.134000273187546,
+            "radar_plug_to_typec_head_mm": 25.262642176891774
+          }
+        ]
+      }
+    ],
+    "note": "Continuous conservative envelopes verify rail/web clearance to fixed ear reinforcement. Radar tilt is sampled at 0/20/40 degrees."
+  },
+  "fixing": "Two 3.6 x 25 mm continuous slots; four existing M3 axes X=+/-59,Y=-35/-25 on B top, two screws per slot with OD 8 mm washers. Feet 4 mm thick. Travel outward 10 / inward 2 mm. Select screw length for actual engagement; keep other holes under rails free of raised screw heads.",
+  "installation_order": [
+    "Attach the original radar mating connector first.",
+    "Attach screen to the independent accessory using correctly sized M4 screws.",
+    "Use four M3 screws and OD 8 mm washers through both slots; keep unused holes under sliding rails free of raised screw heads.",
+    "Slide both sides together within the slot stops, then tighten all four M3 screws.",
+    "Insert top-centre Type-C cable and connect the board rear port through the open frame."
+  ],
+  "accessory_bounds_board_mm": {
+    "min": [
+      -66.0,
+      -93.280385,
+      37.535314
+    ],
+    "max": [
+      66.0,
+      -10.5,
+      79.433252
+    ],
+    "size": [
+      132.0,
+      82.780385,
+      41.897938
+    ]
+  },
+  "screen_bounds_board_mm": {
+    "min": [
+      -82.0,
+      -114.178203,
+      16.0
+    ],
+    "max": [
+      82.0,
+      -56.75,
+      107.468566
+    ],
+    "size": [
+      164.0,
+      57.428203,
+      91.468566
+    ]
+  },
+  "hand_planning_envelope": {
+    "radius_mm": 45,
+    "z_mm": [
+      -112,
+      10
+    ],
+    "meaning": "Layout allowance, not validated anthropometry"
+  },
+  "hand_space_clearance_mm": {
+    "accessory": 50.8554062434245,
+    "screen": 56.9100813855813
+  },
+  "existing_parts_overlap": [
+    {
+      "new_part": "accessory",
+      "existing": "radar_plate",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "B_carrier",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "upper_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "lower_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "handle",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "MID360",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "RTK",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "accessory",
+      "existing": "GNSS",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "radar_plate",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "B_carrier",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "upper_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "lower_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "handle",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "MID360",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "RTK",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "screen",
+      "existing": "GNSS",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "radar_plate",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "B_carrier",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "upper_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "lower_cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "handle",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "MID360",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "RTK",
+      "overlap_mm3": 0.0
+    },
+    {
+      "new_part": "typec_plug_reference",
+      "existing": "GNSS",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "M3_tool_access": [
+    {
+      "xy_mm": [
+        -59.0,
+        -35.0
+      ],
+      "tool_diameter_mm": 8,
+      "vertical_tool_height_mm": 60
+    },
+    {
+      "xy_mm": [
+        -59.0,
+        -25.0
+      ],
+      "tool_diameter_mm": 8,
+      "vertical_tool_height_mm": 60
+    },
+    {
+      "xy_mm": [
+        59.0,
+        -35.0
+      ],
+      "tool_diameter_mm": 8,
+      "vertical_tool_height_mm": 60
+    },
+    {
+      "xy_mm": [
+        59.0,
+        -25.0
+      ],
+      "tool_diameter_mm": 8,
+      "vertical_tool_height_mm": 60
+    }
+  ],
+  "radar_tilt_checks": [
+    {
+      "angle_deg": 0,
+      "maximum_overlap_mm3": 0.0,
+      "cable_surface_clearance_mm": 9.834015583407302,
+      "radar_plug_to_typec_plug_clearance_mm": 7.589067404221233
+    },
+    {
+      "angle_deg": 20,
+      "maximum_overlap_mm3": 0.0,
+      "cable_surface_clearance_mm": 2.781107959597347,
+      "radar_plug_to_typec_plug_clearance_mm": 3.8427504974472377
+    },
+    {
+      "angle_deg": 40,
+      "maximum_overlap_mm3": 0.0,
+      "cable_surface_clearance_mm": 5.858706099524085,
+      "radar_plug_to_typec_plug_clearance_mm": 26.701174471570056
+    }
+  ],
+  "cable_planning": {
+    "diameter_envelope_mm": 6,
+    "minimum_curve_radius_in_example_mm": 11.193532972168425,
+    "board_endpoint_xyz_assumed_mm": [
+      33.0,
+      -39.0,
+      20.5
+    ],
+    "top_access_local_uv_w_mm": {
+      "u": [
+        -20,
+        20
+      ],
+      "v": [
+        50.5,
+        80.5
+      ],
+      "w": [
+        -3,
+        11
+      ]
+    },
+    "board_rear_access_mm": {
+      "x": [
+        19,
+        49
+      ],
+      "y": [
+        -74,
+        -39
+      ],
+      "z": [
+        12,
+        27
+      ]
+    },
+    "wire_clearance_checks": [
+      {
+        "object": "radar_plate",
+        "centreline_clearance_mm": 15.995740088688716,
+        "clearance_after_radius_mm": 12.995740088688716
+      },
+      {
+        "object": "B_carrier",
+        "centreline_clearance_mm": 28.837247568114876,
+        "clearance_after_radius_mm": 25.837247568114876
+      },
+      {
+        "object": "upper_cover",
+        "centreline_clearance_mm": 6.8731361109758335,
+        "clearance_after_radius_mm": 3.8731361109758335
+      },
+      {
+        "object": "lower_cover",
+        "centreline_clearance_mm": 11.095156600967831,
+        "clearance_after_radius_mm": 8.095156600967831
+      },
+      {
+        "object": "handle",
+        "centreline_clearance_mm": 26.0,
+        "clearance_after_radius_mm": 23.0
+      },
+      {
+        "object": "MID360",
+        "centreline_clearance_mm": 12.847517922793383,
+        "clearance_after_radius_mm": 9.847517922793383
+      },
+      {
+        "object": "RTK",
+        "centreline_clearance_mm": 12.834015583407302,
+        "clearance_after_radius_mm": 9.834015583407302
+      },
+      {
+        "object": "GNSS",
+        "centreline_clearance_mm": 29.97507133100779,
+        "clearance_after_radius_mm": 26.97507133100779
+      },
+      {
+        "object": "accessory",
+        "centreline_clearance_mm": 4.594094044132898,
+        "clearance_after_radius_mm": 1.5940940441328983
+      },
+      {
+        "object": "screen",
+        "centreline_clearance_mm": 7.134948096885807,
+        "clearance_after_radius_mm": 4.134948096885807
+      },
+      {
+        "object": "radar_external_plug",
+        "centreline_clearance_mm": 22.0,
+        "clearance_after_radius_mm": 19.0
+      },
+      {
+        "object": "hand_space",
+        "centreline_clearance_mm": 12.137367144478729,
+        "clearance_after_radius_mm": 9.137367144478729
+      }
+    ],
+    "connector_access_checks": [
+      {
+        "name": "top_access",
+        "bounds_board_mm": {
+          "min": [
+            -20.0,
+            -66.276279,
+            101.968566
+          ],
+          "max": [
+            20.0,
+            -39.151924,
+            134.949328
+          ],
+          "size": [
+            40.0,
+            27.124356,
+            32.980762
+          ]
+        },
+        "maximum_overlap_mm3": 0.0
+      },
+      {
+        "name": "board_access",
+        "bounds_board_mm": {
+          "min": [
+            19.0,
+            -74.0,
+            12.0
+          ],
+          "max": [
+            49.0,
+            -39.0,
+            27.0
+          ],
+          "size": [
+            30.0,
+            35.0,
+            15.0
+          ]
+        },
+        "maximum_overlap_mm3": 0.0
+      }
+    ]
+  },
+  "radar_external_connector": {
+    "added_rear_projection_mm": 10,
+    "bounds_board_mm": {
+      "min": [
+        -8.0,
+        -55.3,
+        79.402
+      ],
+      "max": [
+        8.0,
+        -45.3,
+        95.402
+      ],
+      "size": [
+        16.0,
+        10.0,
+        16.0
+      ]
+    },
+    "note": "Existing rear connector outline expanded by 2 mm in X and Z, plus 10 mm outward along rear -Y. Confirm actual mating plug."
+  },
+  "radar_connector_clearance_mm": {
+    "screen": 5.289019726601581,
+    "accessory": 22.003728002189217,
+    "typec_plug": 7.589067404221233
+  },
+  "source_sha256": {
+    "step/battery_grip_body.step": "89c29345f2ab6fb3df10ae588f00425c50aba91742bea57c3e5ab1badfb05937",
+    "step/battery_grip_bottom_cap.step": "702eae93324a43697b8915b99a98b79fe7428fbbd0fb7f31a7e8cc894089cd3e",
+    "step/board_and_bracket_all_parts.step": "ef98e1d5418b6fd8b039c732498ba88d3d8dc96e93e766714ad2438977f643c4",
+    "step/board_cover_lower.step": "b82176860ad51606b7042acfcf05602485d7c254903bc43c49ffd70bff975156",
+    "step/board_cover_upper.step": "789ad5d320356f64c13c81cc6b9d3e04a313ef864d7e7802ea2a2efaf728be76",
+    "step/board_cover_upper_optA_topfacedown.step": "263ae3251ba2dbc4206e158233ca56ea32b5dba74c31a81860ca4f93a5eee865",
+    "step/board_cover_upper_optB_topfaceup.step": "c756e4729d5af5654ffa4cf3dcf4470a6d94303032a206aff9fed586750c00fc",
+    "step/part_a_radar_plate.step": "9c9bf92cf9b7334e1db180e0cc093604f1e7b6cab78e397e96b1abdd2e6dede9",
+    "step/part_b_tilt_base.step": "5d33e960e196fd763206dcf84417fa910c201904528dcd3fd4212533662e01da",
+    "step/part_b_tilt_base_uwb_upright.step": "cc161ce14568328ec218f8eef2e9dfabfbe5dff335fae0ce1229429abdf8d9a3",
+    "step/rtk_antenna_mount_v6.step": "30ec1b9ac3612ba875d8bd8dfbc95ccb349e6b188cf7e0fe7826e7bd05a83074",
+    "step/rtk_antenna_mount_v6_metal.step": "8e22c3a329f80fc3817c5c9de1ea6a20fa03001ea2471cdef333f696e5b6ab26",
+    "step/standing_device_uwb_upright.step": "3f8da37733cb2088cf6ec7eaa773c89e4f9fb9089446e8a799ddf629b7f350a8",
+    "step/standing_device_with_rtk_v6.step": "16314df176791fd27333b902576c9e4ee6ec6bb0e583217ed647f605863a394b",
+    "step/standing_device_with_rtk_v6_metal.step": "94e5efac73f656e78c9bf5dcaa3566d9dd406695293342bb1352b8eab98104fe",
+    "step/standing_device_with_uwb.step": "e32c063414da76c5490c27b63c951aba4c921886195dbc58e98869febc6dc74e",
+    "step/standing_handle_body.step": "15487bf211300a5fae1d3ecdd408974a521cc4b33c5f05f8a6370083153355ad"
+  },
+  "draft_part": "exports/screen_addon_60deg_DRAFT.step",
+  "draft_assembly": "step/standing_device_with_screen_DRAFT.step",
+  "limitations": [
+    "Screen and mating connectors are planning envelopes, not detailed manufacturer CAD.",
+    "The board rear Type-C endpoint is assumed within the known connector region; exact PCB port positions need physical confirmation.",
+    "Cable is an example route: centreline distances reserve a 3 mm radius; actual cable bend requirements and connector overmoulds may differ.",
+    "No print strength, strain-relief, ergonomics, optical point-loss or physical assembly testing. Original parts do not require reprinting."
+  ],
+  "outputs_sha256": {
+    "exports/screen_addon_60deg_DRAFT.step": "668b65279746f9e7b04326fe02dbd671184b6845dcba6c8a68f998c24f9bb30f",
+    "step/standing_device_with_screen_DRAFT.step": "eed9d0c9e3be99a6ecbbe2e2be5dd763a49f1d6de93fafe457c41b7d8b320f6d",
+    "renders/screen_addon_60deg_draft.png": "430d17d5ab9b73fd849a540306ca0a68f05ec47472bacf3b0d6ebe6e25490941",
+    "renders/screen_addon_60deg_detail.png": "1e1a0dd3b7724c542f488ed0357e854e15bb8e7bd97f8a9fbc5e70857dc08b91",
+    "renders/screen_addon_slide_clearance.png": "06f33286b1fed4b799aa679d8f75c85cfdc91b4ca5e716be8c02aec902ba0a47"
+  }
+}

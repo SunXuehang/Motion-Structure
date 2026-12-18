@@ -1,5 +1,11 @@
 # 手持式 MID-360 扫描装置 · 参数化结构件
 
+## 屏幕支架草案
+
+新增固定 60° 的独立屏幕背架，使用 B 托板后侧四个既有 M3 安装孔，通过两条长槽前后调距。下载[支架单件 STEP](exports/screen_addon_60deg_DRAFT.step)、[屏幕安装整机 STEP](step/standing_device_with_screen_DRAFT.step)，或查看[尺寸、安装顺序与复现说明](README_SCREEN.md)。当前为待实物试装草案。
+
+![屏幕支架草案安装侧视](renders/screen_addon_side_view.png)
+
 ![当前完整结构：站立手柄与 V6 RTK 天线支架](renders/current_structure_v6.png)
 
 上图直接依据[当前整机 STEP](step/standing_device_with_rtk_v6.step) 绘制，展示站立手柄方案的 6 个打印件、MID-360 和 GNSS 天线外形包络。右侧为顶部安装细节；相机、开发板、线缆和金属紧固件未显示。
